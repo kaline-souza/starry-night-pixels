@@ -25,7 +25,7 @@ mesmos 160 mil pixels da foto original, só rearranjados.
 |---|---|
 | ![Cacto sob céu azul forte](images/cactus.jpg) | ![A Noite Estrelada nas cores do cacto](images/cactus-starry-night.png) |
 
-### Cactos depois da chuva
+### Cacto (São Paulo do Potengi/RN)
 
 | Foto original | Rearranjada como A Noite Estrelada |
 |---|---|
