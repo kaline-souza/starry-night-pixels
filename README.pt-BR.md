@@ -31,7 +31,7 @@ mesmos 160 mil pixels da foto original, só rearranjados.
 |---|---|
 | ![Cactos verdes no campo](images/cactus-2.jpg) | ![A Noite Estrelada em tons de verde](images/cactus-2-starry-night.png) |
 
-### Praia ao pôr do sol
+### Praia (Pirangi do Sul/RN)
 
 | Foto original | Rearranjada como A Noite Estrelada |
 |---|---|
