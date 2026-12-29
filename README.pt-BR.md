@@ -19,7 +19,7 @@ mesmos 160 mil pixels da foto original, só rearranjados.
 
 ## Resultados
 
-### Cacto na Caatinga (Seridó/RN)
+### Cacto (Sítio Novo/RN)
 
 | Foto original | Rearranjada como A Noite Estrelada |
 |---|---|
