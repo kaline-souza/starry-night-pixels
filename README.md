@@ -19,19 +19,19 @@ the same 160,000 pixels as the original photo, only rearranged.
 
 ## Results
 
-### Cactus in the Caatinga (Seridó, Brazil)
+### Cactus (Sítio Novo, Brazil)
 
 | Original photo | Rearranged as The Starry Night |
 |---|---|
 | ![Cactus under a deep blue sky](images/cactus.jpg) | ![The Starry Night in cactus colors](images/cactus-starry-night.png) |
 
-### Cactus after the rain
+### Cactus (São Paulo do Potengi, Brazil)
 
 | Original photo | Rearranged as The Starry Night |
 |---|---|
 | ![Green cacti in a field](images/cactus-2.jpg) | ![The Starry Night in green tones](images/cactus-2-starry-night.png) |
 
-### Beach at sunset
+### Beach (Pirangi do Sul, Brazil)
 
 | Original photo | Rearranged as The Starry Night |
 |---|---|
